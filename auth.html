@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LifePilot — Log in or create your space</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css?v=10">
+<link rel="stylesheet" href="css/theme.css?v=17">
+</head>
+<body>
+<div class="auth-wrap">
+  <aside class="auth-side">
+    <a class="brand" href="index.html"><span class="brand-mark" data-icon="logo" data-size="17"></span> LifePilot</a>
+    <div class="auth-quote">
+      <div class="kicker">Never Miss What Matters</div>
+      <h2>Your responsibilities, finally in one intelligent place.</h2>
+      <p>Upload a bill. LifePilot reads it, proposes the task and reminder, and waits for your confirmation — then logs exactly what it did.</p>
+      <div class="auth-points">
+        <div><span data-icon="check" data-size="15"></span><span>Documents become tasks, reminders and calendar deadlines.</span></div>
+        <div><span data-icon="check" data-size="15"></span><span>A briefing built from your actual bills, dates and events.</span></div>
+        <div><span data-icon="check" data-size="15"></span><span>Every agent action is logged with its approval state.</span></div>
+        <div><span data-icon="check" data-size="15"></span><span>Nothing sensitive runs without you saying yes.</span></div>
+      </div>
+    </div>
+    <p class="tiny" style="color:var(--muted-2);max-width:360px">Accounts and records are stored in a private cloud database with hashed passwords and server-side sessions. No cloud AI model, no OCR and no payment access in this build.</p>
+  </aside>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <h1 id="authTitle">Welcome back</h1>
+      <p id="authSub">Log in to pick up where your responsibilities left off.</p>
+
+      <div class="auth-tabs" role="tablist">
+        <button type="button" data-tab="login" class="active" role="tab">Log in</button>
+        <button type="button" data-tab="signup" role="tab">Sign up</button>
+      </div>
+
+      <form id="authForm" novalidate>
+        <label class="field" id="nameField" style="display:none">
+          <span>Full name</span>
+          <input class="input" type="text" name="name" id="authName" placeholder="e.g. Aarav Mehta" autocomplete="name">
+        </label>
+        <label class="field">
+          <span>Email</span>
+          <input class="input" type="email" name="email" id="authEmail" placeholder="you@example.com" autocomplete="email" required>
+        </label>
+        <label class="field">
+          <span>Password</span>
+          <div class="pw-wrap">
+            <input class="input" type="password" name="password" id="authPassword" placeholder="At least 6 characters" autocomplete="current-password" required minlength="6">
+            <button type="button" class="pw-toggle" id="pwToggle" aria-label="Show password" data-icon="eye" data-size="16"></button>
+          </div>
+        </label>
+        <div class="notice error" id="authError" style="display:none;margin-bottom:14px"></div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg" id="authSubmit">Log in</button>
+      </form>
+
+      <div class="divider-or">or</div>
+      <button type="button" class="btn btn-soft btn-block" id="demoBtn">Explore the live demo with sample data</button>
+      <p class="tiny" style="color:var(--muted-2);margin-top:12px;text-align:center">Demo signs you into your own sample account, saved to the cloud, with clearly-labelled records you can reset any time.</p>
+
+      <p class="small muted mt-24" style="text-align:center"><a href="index.html" style="color:var(--primary-2)">← Back to the website</a></p>
+    </div>
+  </main>
+</div>
+
+<script src="js/icons.js?v=10"></script>
+<script src="js/store.js?v=10"></script>
+<script src="js/auth.js?v=10"></script>
+</body>
+</html>

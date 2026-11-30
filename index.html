@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LifePilot — Never Miss What Matters</title>
+<meta name="description" content="LifePilot is an AI personal agent that reads your documents, tracks deadlines, creates tasks and reminders, and helps you stay ahead of everyday life.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css?v=10">
+<link rel="stylesheet" href="css/theme.css?v=17">
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="container inner">
+    <a class="brand" href="index.html"><span class="brand-mark" data-icon="logo" data-size="17"></span> LifePilot</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost btn-sm" href="auth.html">Log in</a>
+      <a class="btn btn-primary btn-sm" href="auth.html?mode=signup">Get Started</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> Personal AI life-management agent</span>
+      <h1 class="hero-title">Your Life, Organized.<br><span class="grad">Your Time, Protected.</span></h1>
+      <p class="hero-sub">Meet your personal AI agent that understands your documents, organizes your responsibilities, tracks important deadlines and helps you stay ahead of everyday life.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="auth.html?demo=1">Start Managing My Life <span data-icon="arrow" data-size="16"></span></a>
+        <a class="btn btn-ghost btn-lg" href="#features">Explore Features</a>
+      </div>
+      <div class="hero-meta">
+        <span><span data-icon="check" data-size="13"></span> No sign-up needed for the demo</span>
+        <span><span data-icon="shield" data-size="13"></span> Your records stay in your private cloud account</span>
+      </div>
+    </div>
+
+    <div style="position:relative">
+      <div class="preview" aria-hidden="true">
+        <div class="preview-bar"><i></i><i></i><i></i><span class="url">app.lifepilot / dashboard</span></div>
+        <div class="preview-body">
+          <div class="row between">
+            <div>
+              <div style="font-size:12.5px;font-weight:600">Good morning, Aarav.</div>
+              <div style="font-size:10px;color:#64748B">Monday, 30 November 2026</div>
+            </div>
+            <div style="font-size:10px;padding:3px 8px;border-radius:99px;background:rgba(139,92,246,.16);color:#C4B5FD">5 responsibilities</div>
+          </div>
+          <div class="pv-row">
+            <div class="pv-stat"><b>6</b><span>Pending tasks</span></div>
+            <div class="pv-stat"><b>3</b><span>Upcoming events</span></div>
+            <div class="pv-stat"><b>2</b><span>Urgent deadlines</span></div>
+          </div>
+          <div class="pv-brief">
+            <div class="tag">AI daily briefing</div>
+            <p>Your project submission is approaching. Your electricity bill of ₹1,250 is due in 5 days, and you have a doctor appointment at 3:00 PM. I've organised your priorities so you can focus on what matters.</p>
+          </div>
+          <div class="pv-task"><span class="box done"></span><span>Pay electricity bill</span><em>BESCOM · ₹1,250</em></div>
+          <div class="pv-task"><span class="box"></span><span>Submit final project report</span><em>in 3 days</em></div>
+          <div class="pv-task"><span class="box"></span><span>Doctor appointment</span><em>3:00 PM</em></div>
+        </div>
+      </div>
+      <div class="float-card">
+        <div class="ring" data-icon="check" data-size="14"></div>
+        <div><b style="font-size:11.5px;display:block">Workflow complete</b><span style="color:#94A3B8">1 task created · 1 reminder scheduled</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="problem">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">The problem</div>
+      <h2>Life admin doesn't fail loudly. It quietly slips.</h2>
+      <p>Bills, renewals, fees, appointments and documents live in twelve different places. The mental load of remembering all of it is the actual problem.</p>
+    </div>
+    <div class="grid-3">
+      <div class="problem-item"><span class="x" data-icon="x" data-size="13"></span><div><strong>Forgotten payments</strong><p>A bill hides in an email and the late fee arrives before you notice.</p></div></div>
+      <div class="problem-item"><span class="x" data-icon="x" data-size="13"></span><div><strong>Missed deadlines</strong><p>College fees, submissions and renewals with no single source of truth.</p></div></div>
+      <div class="problem-item"><span class="x" data-icon="x" data-size="13"></span><div><strong>Expired documents</strong><p>Insurance, licences and policies that expired months ago.</p></div></div>
+      <div class="problem-item"><span class="x" data-icon="x" data-size="13"></span><div><strong>Unorganised schedules</strong><p>Appointments that clash because nothing sees the whole week.</p></div></div>
+      <div class="problem-item"><span class="x" data-icon="x" data-size="13"></span><div><strong>Too many responsibilities</strong><p>Work, study, home and health competing for the same attention.</p></div></div>
+      <div class="problem-item"><span class="x" data-icon="x" data-size="13"></span><div><strong>Tools that only store</strong><p>Every to-do app asks you to do the thinking and the typing. Again.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="solution">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">The solution</div>
+      <h2>An agent that does the admin, not just stores it.</h2>
+      <p>LifePilot reads the paperwork, pulls out what matters, turns it into tasks and reminders, and tells you what to do first — while keeping every sensitive action behind your approval.</p>
+    </div>
+    <div class="grid-3">
+      <div class="feature-card">
+        <div class="ico" data-icon="scan" data-size="17"></div>
+        <h3>It reads your paperwork</h3>
+        <p>Upload a bill, receipt or notice. LifePilot extracts the issuer, amount, due date and renewal date — and leaves anything unclear blank instead of guessing.</p>
+      </div>
+      <div class="feature-card">
+        <div class="ico" data-icon="zap" data-size="17"></div>
+        <h3>It does the follow-up work</h3>
+        <p>Confirm once and it creates the task, schedules the reminder chain and updates your dashboard. Every action is written to a transparent activity log.</p>
+      </div>
+      <div class="feature-card">
+        <div class="ico" data-icon="shield" data-size="17"></div>
+        <h3>It asks before it acts</h3>
+        <p>No silent changes, no invented dates, no payments. Proposals wait for your approval, and you can reject or undo anything.</p>
+      </div>
+    </div>
+    <div class="row gap-10 wrap center mt-24" style="font-size:12px;color:#94A3B8">
+      <span class="pill pill-violet">Upload</span><span data-icon="arrow" data-size="12"></span>
+      <span class="pill pill-violet">Understand</span><span data-icon="arrow" data-size="12"></span>
+      <span class="pill pill-violet">Organise</span><span data-icon="arrow" data-size="12"></span>
+      <span class="pill pill-violet">Prioritise</span><span data-icon="arrow" data-size="12"></span>
+      <span class="pill pill-violet">Remind</span><span data-icon="arrow" data-size="12"></span>
+      <span class="pill pill-success">Complete</span>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">Core features</div>
+      <h2>Seven connected modules. One place for your life admin.</h2>
+      <p>Every module reads and writes the same records, so your dashboard, calendar, analytics and assistant never disagree with each other.</p>
+    </div>
+    <div class="grid-3">
+      <div class="feature-card"><div class="ico" data-icon="file" data-size="17"></div><h3>Smart document intelligence</h3><p>Bills, receipts, insurance papers and renewal notices become structured, editable records — with duplicate detection before anything is created twice.</p></div>
+      <div class="feature-card"><div class="ico" data-icon="sparkles" data-size="17"></div><h3>AI personal assistant</h3><p>“Remind me to pay my electricity bill on December 5.” It extracts the task, shows you exactly what it will save, then waits for confirmation.</p></div>
+      <div class="feature-card"><div class="ico" data-icon="tasks" data-size="17"></div><h3>Intelligent task management</h3><p>Priorities, deadlines, categories and both list and board views. AI suggests priority; you stay in charge of the final call.</p></div>
+      <div class="feature-card"><div class="ico" data-icon="calendar" data-size="17"></div><h3>Smart calendar</h3><p>Day, week, month and agenda views that show events, task deadlines and bill due dates together, with conflict detection and suggested slots.</p></div>
+      <div class="feature-card"><div class="ico" data-icon="bell" data-size="17"></div><h3>Automated reminders</h3><p>7, 3, 1 and 0 days before — in-app and by email, so reminders still arrive when the site is closed. Snooze and duplicate prevention included.</p></div>
+      <div class="feature-card"><div class="ico" data-icon="wallet" data-size="17"></div><h3>Bills & payment tracking</h3><p>Amounts, due dates, recurring bills, monthly totals and payment history. Tracking only — LifePilot never moves money.</p></div>
+      <div class="feature-card"><div class="ico" data-icon="zap" data-size="17"></div><h3>Automation center</h3><p>Five transparent workflows with pause, resume, approve, reject, undo and a full execution history with error reasons.</p></div>
+      <div class="feature-card"><div class="ico" data-icon="chart" data-size="17"></div><h3>Reports & analytics</h3><p>Completion rates, priority mix, monthly spend and upcoming deadlines — calculated from your records, with honest empty states.</p></div>
+      <div class="feature-card"><div class="ico" data-icon="target" data-size="17"></div><h3>Signature daily briefing</h3><p>A short, specific summary of what actually matters today, built from your tasks, bills, events and renewals every time you open the dashboard.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">How it works</div>
+      <h2>Five steps, then it stays out of your way.</h2>
+      <p>The whole point is that the boring part happens without you thinking about it.</p>
+    </div>
+    <div class="grid-3" style="grid-template-columns:repeat(5,1fr)">
+      <div class="step"><div class="num">1</div><h4>Upload information</h4><p>A bill, a renewal notice, a receipt, or just a sentence.</p></div>
+      <div class="step"><div class="num">2</div><h4>AI understands it</h4><p>Issuer, amount, dates and instructions are extracted and shown to you.</p></div>
+      <div class="step"><div class="num">3</div><h4>It organises</h4><p>Records are filed, prioritised and linked to the right module.</p></div>
+      <div class="step"><div class="num">4</div><h4>It reminds you</h4><p>A reminder chain is scheduled before the deadline, not after.</p></div>
+      <div class="step"><div class="num">5</div><h4>You complete it</h4><p>Mark it done and your dashboard and analytics update instantly.</p></div>
+    </div>
+    <div class="card mt-24" style="border-color:rgba(139,92,246,.3);background:linear-gradient(140deg,rgba(139,92,246,.14),rgba(21,27,45,.7))">
+      <div class="row gap-16 wrap between">
+        <div style="max-width:640px">
+          <div class="kicker" style="margin-bottom:6px">Signature feature</div>
+          <h3 style="font-size:16px;margin-bottom:6px">The Morning Briefing</h3>
+          <p class="small" style="color:#C9D2E2;line-height:1.65">“Good morning! You have 5 responsibilities today. Your project submission is approaching, your electricity bill is due in 5 days, and you have a doctor appointment at 3 PM. I've organised your priorities so you can focus on what matters.”</p>
+        </div>
+        <a class="btn btn-primary" href="auth.html?demo=1">See it with live data <span data-icon="arrow" data-size="14"></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">About LifePilot</div>
+      <h2>Built around one rule: never claim what isn't true.</h2>
+      <p>LifePilot was designed for people who are tired of managing their own admin. That means it has to be trustworthy about what it knows, what it did and what it cannot do.</p>
+    </div>
+    <div class="grid-2 mb-24">
+      <div class="card">
+        <h3 style="font-size:15px;margin-bottom:8px">What this build actually does</h3>
+        <ul class="stack gap-10" style="font-size:13px;color:var(--muted)">
+          <li class="row gap-10"><span data-icon="check" data-size="14"></span> Stores real accounts, tasks, documents, bills, reminders and events in a private cloud database, so they follow you across devices.</li>
+          <li class="row gap-10"><span data-icon="check" data-size="14"></span> Extracts document fields with a rule engine that leaves unknown values blank.</li>
+          <li class="row gap-10"><span data-icon="check" data-size="14"></span> Creates tasks and reminders through a confirmation step, then logs the result.</li>
+          <li class="row gap-10"><span data-icon="check" data-size="14"></span> Derives every dashboard number and chart from stored records — nothing is hardcoded.</li>
+          <li class="row gap-10"><span data-icon="check" data-size="14"></span> Isolates each account's data and deletes it completely on request.</li>
+          <li class="row gap-10"><span data-icon="check" data-size="14"></span> Schedules email reminders for bills, deadlines and renewals with Resend, so they are delivered while the site is closed.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="font-size:15px;margin-bottom:8px">What it deliberately does not pretend</h3>
+        <ul class="stack gap-10" style="font-size:13px;color:var(--muted)">
+          <li class="row gap-10"><span data-icon="alert" data-size="14"></span> No cloud AI model is connected, so the assistant runs locally on rules — stated on every chat screen.</li>
+          <li class="row gap-10"><span data-icon="alert" data-size="14"></span> Scanned-image OCR and PDF text extraction are not enabled; you confirm the text it should read.</li>
+          <li class="row gap-10"><span data-icon="alert" data-size="14"></span> Reminders are in-app (and browser alerts while the tab is open) — there is no background scheduler.</li>
+          <li class="row gap-10"><span data-icon="alert" data-size="14"></span> Email reminders need a verified sending domain in Resend. Without one, the test sender can only reach the account owner's inbox.</li>
+          <li class="row gap-10"><span data-icon="alert" data-size="14"></span> No card payments and no bank connections.</li>
+          <li class="row gap-10"><span data-icon="alert" data-size="14"></span> Accounts use email and password with hashed credentials and server-side sessions, but there is no password-reset email yet.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="trust">
+      <div class="item"><span class="ico" data-icon="lock" data-size="15"></span><div><h4>Yours alone</h4><p>Records are scoped to your account and stored in a private cloud database.</p></div></div>
+      <div class="item"><span class="ico" data-icon="shield" data-size="15"></span><div><h4>Human approval</h4><p>Nothing sensitive happens without a confirmation step you can reject.</p></div></div>
+      <div class="item"><span class="ico" data-icon="eye" data-size="15"></span><div><h4>Transparent history</h4><p>Every agent action carries a status, an approval state and an error reason if it failed.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <div class="kicker">Take control</div>
+    <h2>Take Control of Your Everyday Life.</h2>
+    <p>Open the live demo with realistic sample records, or create your own space from scratch.</p>
+    <div class="row gap-12 wrap center">
+      <a class="btn btn-primary btn-lg" href="auth.html?demo=1">Open the live demo <span data-icon="arrow" data-size="16"></span></a>
+      <a class="btn btn-ghost btn-lg" href="auth.html?mode=signup">Create an account</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:12px"><span class="brand-mark" data-icon="logo" data-size="17"></span> LifePilot</div>
+        <p class="small" style="color:var(--muted);max-width:280px">Never Miss What Matters. An AI personal agent for documents, deadlines, bills and the everyday admin of being a person.</p>
+      </div>
+      <div>
+        <h5>Product</h5>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#about">About</a>
+        <a href="auth.html?demo=1">Live demo</a>
+      </div>
+      <div>
+        <h5>Modules</h5>
+        <a href="auth.html?demo=1">Documents</a>
+        <a href="auth.html?demo=1">Tasks & calendar</a>
+        <a href="auth.html?demo=1">Reminders</a>
+        <a href="auth.html?demo=1">Analytics</a>
+      </div>
+      <div>
+        <h5>Trust</h5>
+        <a href="#about">Privacy & security</a>
+        <a href="#about">What this build does</a>
+        <a href="auth.html">Log in</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> LifePilot · A prototype product demo.</span>
+      <span>Built for the Freebuff hackathon · Your data stays in your own cloud account.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/icons.js?v=11"></script>
+<script>
+  document.querySelectorAll('[data-icon]').forEach(function (el) {
+    el.innerHTML = ic(el.dataset.icon, Number(el.dataset.size) || 18);
+  });
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var target = document.querySelector(a.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+  fetch('/api/session', { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (data) {
+    if (!data || !data.user) return;
+    document.querySelectorAll('.nav-actions a').forEach(function (a) {
+      if (a.textContent.trim() === 'Log in') { a.textContent = 'Open app'; a.href = 'app.html'; }
+    });
+  }).catch(function () { /* static preview without the API */ });
+</script>
+</body>
+</html>

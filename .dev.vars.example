@@ -1,0 +1,7 @@
+# Copy this file to .dev.vars (same folder) and fill in your own values.
+# .dev.vars is git-ignored, so keys never reach GitHub.
+# Without these the app still works; only email reminders stay off.
+
+RESEND_API_KEY=
+EMAIL_FROM=LifePilot <onboarding@resend.dev>
+SITE_URL=http://localhost:8787

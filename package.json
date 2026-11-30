@@ -1,0 +1,17 @@
+{
+  "name": "lifepilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LifePilot — one calmer place for tasks, bills, documents, reminders and your calendar.",
+  "scripts": {
+    "dev": "wrangler dev --port 8787",
+    "start": "wrangler dev --port 8787",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create lifepilot-db",
+    "files:create": "wrangler r2 bucket create lifepilot-files"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  }
+}
